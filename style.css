@@ -1,0 +1,447 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;
+scroll-behavior: smooth;
+}
+
+
+body{
+    --azul: #04041b;
+    --cinza: #363535;
+    --cinzaescuro: #1f1e1e;
+}
+
+body.light {
+    --azul: #67b4f38a;
+    --cinza: #afacac;
+    --cinzaescuro: #8b8a8a;
+}
+
+header{
+padding: 30px;
+width:97% ;
+position: fixed;
+background-color: var(--cinza);
+height: 100px;
+border-radius: 30px;
+margin-top: 15px;
+box-shadow: 0px 0px 10px white;
+margin-left: 1.5%;
+}
+
+
+.header{display: flex;
+justify-content: space-between;
+max-width: 1600px;
+align-items: center;
+margin: 0 auto;
+color: white;
+
+}
+
+header menu{display: flex;
+gap: 30px;
+list-style: none;
+}
+
+header menu a{text-decoration: none;
+color : white;
+font-size: 1.5em;
+}
+
+header menu a:hover{
+    color: rgb(79, 130, 241);
+    font-size: 2.0em;
+    transition: 0.4s;
+}
+
+#modoescuro{
+    height: 30px;
+    width: 50px;
+    border-radius: 15px;
+    background-color: var(--azul);
+}
+
+#pagina1 {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    justify-items: center;
+    background-color: var(--azul);
+}
+
+#foto{
+    height: 300px;
+    width: 300px;
+    border-radius: 150px;
+    box-shadow: 0px 0px 30px #1c82e0;
+}
+#image{
+    height: 300px;
+    width: 300px;
+    border-radius: 150px ;
+}
+
+
+
+#txtcima{
+    justify-self: start;
+    font-size: 3.0em;
+    height: 400px;
+    margin-top: 100px;
+    font-family: "Momo Trust Sans", sans-serif;
+    color: white;
+}
+
+
+
+#cont{
+    background-color: #04041b;
+    height: 50px;
+    width: 120px;
+    display: flex;
+    margin-top: 50px;
+    border-radius: 15px;
+    font-weight: 500;
+    font-size: 0.4em;
+    font-family: "Momo Trust Sans", sans-serif;
+    border: 2px solid rgb(105, 138, 211);
+    color: white;
+}
+
+#cont:hover{
+    background-color: rgb(105, 138, 211);
+    transition: 0.6s;
+    color: black;
+}
+
+#nome{
+    color: rgb(105, 138, 211);
+    font-weight: 900;
+}
+
+
+#pagina2 {
+    height: 120vh;
+    display: grid;
+    justify-content: center;
+    background-color: var(--cinza);
+}
+#container{
+    background-color: var(--azul);
+    margin-top: 150px;
+    height: 90vh;
+    width: 1300px;
+    border-radius: 30px;
+    box-shadow: 0px 0px 15px #1c82e0;
+}
+
+#box{
+    height: 600px;
+    width: 1300px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 2%;
+}
+
+#img{
+    background-color: #ffffff;
+    height: 450px;
+    width: 500px;
+}
+
+#image2{
+    height: 450px;
+    width: 500px;
+
+}
+
+#sob{
+    font-size: 2.5em;
+    padding-left: 90px;
+    padding-top: 60px;
+    font-family: "Momo Trust Sans", sans-serif;
+    color: rgb(105, 138, 211);
+    padding-bottom: 60px;
+    width: 450px;
+
+}
+
+#sob:hover{
+    letter-spacing: 5px;
+    transition: 0.4s;
+}
+
+#bola{
+    height: 25px;
+    width: 25px;
+    border-radius: 15px;
+    position: absolute;
+    margin-bottom: 33%;
+    background-color: white;
+}
+
+#linha{
+    height: 600px;
+    width: 5px;
+    border-radius: 15px;
+    opacity: 0.7;
+    position: absolute;
+    background-color: white;
+
+}
+
+#text{
+    width: 520px;
+    height: 500px;
+    font-size: 1.2em;
+    text-align: justify;
+    font-family: "Google Sans Code", monospace;
+    color: white;
+}
+
+#pagina3 {
+    height: 80vh;
+    justify-content: center;
+    background-color: var(--cinza);
+}
+
+#hab{
+    font-size: 3.0em;
+    color: white;
+    font-family: "Momo Trust Sans", sans-serif;  
+    height: 50px;
+    margin-left: 73%;
+    width: 300px;
+}
+
+#hab:hover{
+    letter-spacing: 2px;
+    transform: scale(1.3);
+    color: rgb(105, 138, 211);
+    transition: 0.6s;
+    text-decoration: underline;
+}
+
+
+
+#container2{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    margin-top: 7%;
+    width: 1300px;
+    margin-left: 20%;
+    height: 450px;
+    width: 1300px;
+}
+
+#skills{
+    height: 100px;
+    width: 200px;
+    background-color: var(--cinzaescuro);
+    color: white;
+    border-radius: 20px;
+    display: grid;
+    justify-content: center;
+    box-shadow: 0px 0px 8px #ffffff;
+
+
+}
+#img2{
+    height: 30px;
+    width: 30px;
+    fill: #ffffff;
+    background-color: white;
+    border-radius: 50px;
+    position: absolute;
+    margin-top: 12px;
+    margin-left: 85px;
+}
+
+div h2{
+    padding-top: 60px;
+    font-family: "Momo Trust Sans", sans-serif;  
+}
+
+#pagina4{
+    height: 100vh;
+    background-color: var(--cinza);
+    display: flex;
+    justify-content: center;
+}
+
+#container3{
+    height: 800px;
+    width: 1400px;
+    background-color: var(--azul);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 30px;
+    box-shadow: 0px 0px 15px #1c82e0;
+}
+
+#proj{
+    color: #ffffff;
+    font-size: 4.0em;
+    margin-left: 5%;
+    font-family: "Momo Trust Sans", sans-serif;  
+    width: 500px;
+    height: 50px;
+    padding-bottom: 10%;
+}
+
+#proj:hover{
+    letter-spacing: 5px;
+    transform: scale(1);
+    color: rgb(105, 138, 211);
+    transition: 0.6s;
+    text-decoration: underline;
+
+}
+
+#redes{
+    display: grid;
+    height: 550px;
+    margin-left: 7%;
+}
+
+#git{
+    height: 120px;
+    list-style: none;
+    text-decoration: none;
+    color: #ffffff;
+    display: flex;
+    font-size: 5.0em;
+    font-family: "Momo Trust Sans", sans-serif;  
+    width: 600px;
+    border-radius: 50px;
+}
+
+#git:hover{
+    letter-spacing: 10px;
+    transition: 0.4s;
+}
+
+a img{
+    height: 100px;
+    width: 100px;
+    margin-top: 1%;
+    margin-right: 5%;
+
+}
+
+#linha2{
+        height: 4px;
+        width: 30%;
+        background-color: #757575;
+        position: absolute;
+        margin-top: 7.5%;
+}
+
+#linha3{
+    height: 4px;
+    width: 30%;
+    background-color: #757575;
+    position: absolute;
+    margin-top: 18%;
+}
+
+#pagina5{
+    height: 100vh;
+    background-color: var(--cinza);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#container4{
+    height: 800px;
+    width: 1400px;
+    background-color: var(--azul);
+    border-radius: 30px;
+    box-shadow: 0px 0px 15px #1c82e0;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    grid-template-rows: 1fr 1fr 1fr;
+}
+
+#container5{
+    height: 500px;
+    width: 1200px;
+    background-color: var(--cinzaescuro);
+    border-radius: 20px;
+    margin-top: 5%;
+}
+
+#ou{
+    color: #ffffff;
+    font-size: 2.0em;
+    font-family: "Momo Trust Sans", sans-serif; 
+    height: 50px;
+    padding-left: 48%;    
+}
+
+#tell{
+    color: #ffffff;
+    font-size: 2.0em;
+    font-family: "Momo Trust Sans", sans-serif; 
+    padding-left: 37%;
+    padding-bottom: 3%;
+}
+
+#nome2{
+    border: 0;
+    border-radius: 15px;
+    height: 40px;
+    width: 500px;
+    margin: 5%;
+    background-color: var(--cinza);
+}
+
+#email{
+    border: 0;
+    border-radius: 15px;
+    height: 40px;
+    width: 500px;
+    background-color: var(--cinza);
+}
+
+#msg{
+    border: 0;
+    height: 150px;
+    width: 1060px;
+    border-radius: 15px;
+    margin-left: 5%;
+    background-color: var(--cinza);
+}
+
+#enviar{
+    height: 70px;
+    width: 1060px;
+    margin: 5%;
+    border: 0;
+    border-radius: 15px;
+    background-color: var(--cinza);
+    color: #757575;
+    cursor: pointer;
+}
+
+#rodape{
+    height: 7vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--cinzaescuro);
+    color: #ffffff;
+    font-size: 2.0em;
+    font-family: "Momo Trust Sans", sans-serif; 
+}
+
+@media(max-width: 100px ){
+    
+}
